@@ -29,10 +29,6 @@ Pandas
 NumPy
 Streamlit
 
-## Installation
-git clone https://github.com/yourusername/heart-disease-prediction.git
-cd heart-disease-prediction
-pip install -r requirements.txt
 
 streamlit run app.py
 
